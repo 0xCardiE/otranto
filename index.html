@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Otranto — HMS Solent</title>
+  <meta name="description" content="A look at Otranto. HMS Solent, a day out of Brindisi, 4 June 1943. A convoy was reported bound for Vlorë.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%2314110e' width='32' height='32'/%3E%3Ccircle cx='16' cy='14' r='9' fill='none' stroke='%23c4b48a' stroke-width='1.4'/%3E%3Cpath d='M7 18h18' stroke='%231d4e68' stroke-width='3'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --ink: #e7dcc8;
+      --muted: #b3a48c;
+      --line: #8d7344;
+      --bg: #14110e;
+      --card: #1c1814;
+      --paper: #241f19;
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--bg); }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(1200px 500px at 50% -10%, #2a241c 0%, transparent 55%),
+        var(--bg);
+      font-family: Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif;
+      line-height: 1.45;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 48px 22px 72px; }
+    header { text-align: center; margin-bottom: 28px; }
+    .kicker {
+      margin: 0 0 10px;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      font-size: 12px;
+      color: var(--line);
+    }
+    h1 {
+      margin: 0;
+      font-weight: 500;
+      font-size: clamp(56px, 10vw, 92px);
+      letter-spacing: 0.14em;
+      line-height: 0.9;
+    }
+    .rule {
+      width: 72px;
+      height: 1px;
+      margin: 18px auto;
+      background: var(--line);
+      border: 0;
+    }
+    .deck {
+      margin: 0 auto;
+      max-width: 36em;
+      color: var(--muted);
+      font-size: 18px;
+    }
+    .reel {
+      margin: 36px 0 8px;
+      background: #000;
+      border: 1px solid var(--line);
+    }
+    video {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #000;
+    }
+    .caption, figcaption {
+      margin: 8px 2px 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .orders {
+      margin: 42px auto 8px;
+      max-width: 40em;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-weight: 500;
+      font-size: 13px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--line);
+    }
+    .orders p { margin: 0 0 14px; font-size: 18px; }
+    .stills {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px 18px;
+      margin-top: 36px;
+    }
+    .stills figure { margin: 0; }
+    .stills img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid #3a3228;
+      background: var(--paper);
+    }
+    .wide { grid-column: 1 / -1; }
+    footer {
+      margin-top: 48px;
+      padding-top: 18px;
+      border-top: 1px solid #3a3228;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    footer p { margin: 0 0 6px; }
+    @media (max-width: 720px) {
+      .stills { grid-template-columns: 1fr; }
+      .wrap { padding-top: 32px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="kicker">HMS Solent · 4 June 1943</p>
+      <h1>Otranto</h1>
+      <hr class="rule">
+      <p class="deck">A day out of Brindisi. A convoy was reported at dawn, bound for Vlorë.</p>
+    </header>
+
+    <figure class="reel">
+      <video
+        src="media/patrol.mp4"
+        poster="media/briefing.png"
+        controls
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata">
+        A short look at the patrol: the sailing orders, the chart, the periscope, and the bridge.
+      </video>
+    </figure>
+    <p class="caption">The glass, the chart, and the bridge. About twelve seconds.</p>
+
+    <section class="orders">
+      <h2>Sailing orders</h2>
+      <p>You are a day out of Brindisi, in the Strait of Otranto. The convoy is southeast of you. The patches of mines on the chart were left by the Italians.</p>
+      <p>The glass is how you shoot. Center a ship, start the torpedo computer, and fire when the range is inside a mile. Brindisi is the square to the west. Go home when the bow is empty, or when the hull will not take another hit.</p>
+    </section>
+
+    <section class="stills">
+      <figure class="wide">
+        <img src="media/periscope.png" alt="Periscope at 16 feet. A merchant ship sits on the horizon, bearing 194, with the torpedo computer off.">
+        <figcaption>Periscope, 16 feet. Bearing 194. A merchant on the horizon.</figcaption>
+      </figure>
+      <figure>
+        <img src="media/briefing.png" alt="Sailing orders for HMS Solent, 4 June 1943, before casting off from the Strait of Otranto.">
+        <figcaption>Orders, before casting off.</figcaption>
+      </figure>
+      <figure>
+        <img src="media/bridge.png" alt="Bridge lookout at dawn. The sea meets a pale sky, and a ship is a small mark on the horizon, bearing 194.">
+        <figcaption>Bridge. Depth zero. The same bearing, farther off.</figcaption>
+      </figure>
+      <figure class="wide">
+        <img src="media/chart.png" alt="Chart of the strait at 0600. HMS Solent is on the surface, heading 120, with mine patches marked and 706 feet of water under the keel.">
+        <figcaption>Chart, 0600. Heading 120. Mine patches marked. 706 feet under the keel.</figcaption>
+      </figure>
+    </section>
+
+    <footer>
+      <p>A first look at the patrol. It is not open to play.</p>
+      <p>Coastline © OpenStreetMap contributors.</p>
+    </footer>
+  </div>
+</body>
+</html>
